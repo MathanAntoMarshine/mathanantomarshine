@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mathan Marshine | Product Leader</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#020617;color:#e2e8f0;scroll-behavior:smooth}
+
+header{
+  padding:120px 20px;
+  text-align:center;
+  background:radial-gradient(circle at top,#1e293b,#020617);
+}
+
+header h1{font-size:3.2em;font-weight:700}
+header p{opacity:.8;margin-top:10px}
+
+.cta{margin-top:30px}
+.cta a{
+  padding:12px 22px;
+  border-radius:30px;
+  background:#38bdf8;
+  color:#020617;
+  margin:5px;
+  display:inline-block;
+  font-weight:600;
+  transition:.3s
+}
+.cta a:hover{transform:scale(1.05)}
+
+.container{max-width:1100px;margin:auto;padding:60px 20px}
+section{margin-bottom:80px}
+
+h2{font-size:1.8em;margin-bottom:25px;border-left:4px solid #38bdf8;padding-left:12px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+
+.card{
+  background:#0f172a;
+  padding:25px;
+  border-radius:18px;
+  border:1px solid #1e293b;
+  transition:.4s
+}
+.card:hover{
+  transform:translateY(-10px);
+  border-color:#38bdf8;
+  box-shadow:0 10px 30px rgba(56,189,248,.15)
+}
+
+.metric{font-size:2em;font-weight:700;color:#38bdf8}
+
+.timeline{border-left:2px solid #38bdf8;padding-left:25px}
+.timeline div{margin-bottom:30px}
+.timeline h3{color:#38bdf8}
+
+.skills span{
+  display:inline-block;
+  border:1px solid #38bdf8;
+  padding:8px 14px;
+  border-radius:20px;
+  margin:6px;
+  font-size:.85em
+}
+
+.project{
+  padding:25px;
+  border-radius:18px;
+  background:#020617;
+  border:1px solid #1e293b;
+  transition:.3s
+}
+.project:hover{border-color:#38bdf8}
+
+.case-study{
+  margin-top:20px;
+  font-size:.9em;
+  opacity:.85
+}
+
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(2,6,23,.8);
+  backdrop-filter:blur(10px);
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:15px;
+  z-index:1000
+}
+nav a{color:#e2e8f0;text-decoration:none;font-size:.9em}
+nav a:hover{color:#38bdf8}
+
+footer{text-align:center;padding:40px;background:#020617;border-top:1px solid #1e293b}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#impact">Impact</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Mathan Anto Marshine</h1>
+  <p>Senior Product Leader | AI | Data | FinTech</p>
+  <p>Driving multi-million dollar impact through intelligent platforms</p>
+
+  <div class="cta">
+    <a href="mailto:mathan.marshine@gmail.com">Contact</a>
+    <a href="#projects">View Work</a>
+  </div>
+</header>
+
+<div class="container">
+
+<section id="impact">
+  <h2>Impact</h2>
+  <div class="grid">
+    <div class="card"><div class="metric">$150K+</div><p>Revenue generated (TaaS)</p></div>
+    <div class="card"><div class="metric">2454+</div><p>AI requests automated</p></div>
+    <div class="card"><div class="metric">$1M+</div><p>Risk mitigated</p></div>
+    <div class="card"><div class="metric">$100K+</div><p>Cost savings</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>About</h2>
+  <p>
+    I build and scale AI-powered financial systems that solve complex regulatory and operational challenges. 
+    My work sits at the intersection of product strategy, data engineering, and machine learning.
+  </p>
+</section>
+
+<section id="projects">
+  <h2>Case Studies</h2>
+  <div class="grid">
+
+    <div class="project">
+      <h3>Tax AI Bot</h3>
+      <p><b>Problem:</b> High manual workload in tax processing</p>
+      <p><b>Solution:</b> Built rule-based + AI-driven automation</p>
+      <p><b>Impact:</b> 2454+ requests handled in first year</p>
+      <p class="case-study">→ Reduced manual effort & improved accuracy</p>
+    </div>
+
+    <div class="project">
+      <h3>ML Risk Engine</h3>
+      <p><b>Problem:</b> Exposure to compliance penalties</p>
+      <p><b>Solution:</b> Proactive ML detection system</p>
+      <p><b>Impact:</b> Prevented $1M+ risk</p>
+      <p class="case-study">→ Scalable compliance intelligence</p>
+    </div>
+
+    <div class="project">
+      <h3>Tax-as-a-Service</h3>
+      <p><b>Problem:</b> Cost-heavy compliance system</p>
+      <p><b>Solution:</b> Monetized tax platform</p>
+      <p><b>Impact:</b> Generated $150K revenue</p>
+      <p class="case-study">→ Converted cost center to profit engine</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="timeline">
+    <div>
+      <h3>PayPal</h3>
+      <p>Senior Product Manager – AI & Compliance Platforms</p>
+    </div>
+    <div>
+      <h3>Oracle</h3>
+      <p>Associate Consultant – Financial Systems</p>
+    </div>
+    <div>
+      <h3>TCS</h3>
+      <p>Business Analyst – Banking & Reporting</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>Product Strategy</span>
+    <span>AI / ML</span>
+    <span>Data Engineering</span>
+    <span>Python</span>
+    <span>Spark</span>
+    <span>Kafka</span>
+    <span>React</span>
+    <span>Compliance Systems</span>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: mathan.marshine@gmail.com</p>
+  <p>LinkedIn: in.linkedin.com/in/mathanmarshine</p>
+</section>
+
+</div>
+
+<footer>
+  <p>© 2026 Mathan Marshine | Top 1% Product Portfolio</p>
+</footer>
+
+</body>
+</html>
