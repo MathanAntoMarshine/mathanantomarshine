@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mathan Anto Marshine | Principal Data Engineer</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #fff, #9ca3af);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .hover-glow:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(255,255,255,0.1);
+    }
+
+    .transition-all { transition: all 0.4s ease; }
+  </style>
+</head>
+
+<body class="bg-black text-white overflow-x-hidden">
+
+<!-- HERO -->
+<section class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+  <h1 class="text-5xl md:text-8xl font-black gradient-text">Mathan Anto Marshine</h1>
+
+  <p class="mt-6 text-xl md:text-2xl text-gray-400 max-w-3xl">
+    Architecting AI-driven financial infrastructure at global scale
+  </p>
+
+  <p class="mt-6 max-w-2xl text-gray-500">
+    Principal Data Engineer with 17+ years transforming compliance, payments,
+    and accounting systems into scalable, intelligent platforms.
+  </p>
+
+  <div class="mt-10 flex gap-4">
+    <a href="#case" class="bg-white text-black px-6 py-3 rounded-xl font-semibold">Explore Work</a>
+    <a href="#contact" class="border border-gray-600 px-6 py-3 rounded-xl">Contact</a>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="py-24 text-center">
+  <div class="grid md:grid-cols-4 gap-12 max-w-6xl mx-auto">
+    <div>
+      <h2 class="text-5xl font-bold">$1M+</h2>
+      <p class="text-gray-500">Risk Mitigated</p>
+    </div>
+    <div>
+      <h2 class="text-5xl font-bold">150M+</h2>
+      <p class="text-gray-500">Transactions / 30 mins</p>
+    </div>
+    <div>
+      <h2 class="text-5xl font-bold">66%</h2>
+      <p class="text-gray-500">Efficiency Gain</p>
+    </div>
+    <div>
+      <h2 class="text-5xl font-bold">$150K+</h2>
+      <p class="text-gray-500">Revenue Generated</p>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section id="case" class="py-28 px-6 bg-gray-950">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold mb-16">Flagship Systems</h2>
+
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <div class="glass p-8 rounded-2xl hover-glow transition-all">
+        <h3 class="text-2xl font-semibold">AI Tax Platform</h3>
+        <p class="mt-4 text-gray-400">
+          Built AI-powered regulatory automation handling thousands of compliance workflows
+          with near-zero manual intervention.
+        </p>
+        <ul class="mt-4 text-gray-500 text-sm space-y-1">
+          <li>• LLM-based automation</li>
+          <li>• 2400+ workflows automated</li>
+          <li>• Zero compliance penalties</li>
+        </ul>
+      </div>
+
+      <div class="glass p-8 rounded-2xl hover-glow transition-all">
+        <h3 class="text-2xl font-semibold">Self-Healing Data Platform</h3>
+        <p class="mt-4 text-gray-400">
+          Designed resilient DataMart enabling autonomous reconciliation & compliance reporting.
+        </p>
+        <ul class="mt-4 text-gray-500 text-sm space-y-1">
+          <li>• Hadoop + BigQuery</li>
+          <li>• 66% risk reduction</li>
+          <li>• Real-time monitoring</li>
+        </ul>
+      </div>
+
+      <div class="glass p-8 rounded-2xl hover-glow transition-all">
+        <h3 class="text-2xl font-semibold">TaaS (Tax as a Service)</h3>
+        <p class="mt-4 text-gray-400">
+          Converted compliance infrastructure into revenue-generating product.
+        </p>
+        <ul class="mt-4 text-gray-500 text-sm space-y-1">
+          <li>• $150K+ revenue</li>
+          <li>• Product-led growth</li>
+        </ul>
+      </div>
+
+      <div class="glass p-8 rounded-2xl hover-glow transition-all">
+        <h3 class="text-2xl font-semibold">Fraud Detection ML</h3>
+        <p class="mt-4 text-gray-400">
+          Built predictive model detecting TIN mismatches and reducing financial risk.
+        </p>
+        <ul class="mt-4 text-gray-500 text-sm space-y-1">
+          <li>• 82% accuracy</li>
+          <li>• $1M+ risk reduction</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ARCHITECTURE SECTION -->
+<section class="py-28 px-6">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-4xl font-bold mb-12">System Thinking</h2>
+
+    <div class="grid md:grid-cols-3 gap-10 text-gray-400">
+      <div class="glass p-6 rounded-xl">
+        <h4 class="font-semibold">Data Pipelines</h4>
+        <p class="text-sm mt-2">Streaming + Batch (Kafka, PySpark)</p>
+      </div>
+      <div class="glass p-6 rounded-xl">
+        <h4 class="font-semibold">Cloud Architecture</h4>
+        <p class="text-sm mt-2">GCP, BigQuery, DataProc</p>
+      </div>
+      <div class="glass p-6 rounded-xl">
+        <h4 class="font-semibold">AI Systems</h4>
+        <p class="text-sm mt-2">LLMs, Predictive ML</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="py-28 px-6 bg-gray-950">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-4xl font-bold mb-16">Career Timeline</h2>
+
+    <div class="space-y-8">
+      <div class="glass p-6 rounded-xl">PayPal — Senior Data Scientist</div>
+      <div class="glass p-6 rounded-xl">Fintellix — Analytics Manager</div>
+      <div class="glass p-6 rounded-xl">Ramco Systems — Manager</div>
+      <div class="glass p-6 rounded-xl">TCS & Oracle — Consulting</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-28 text-center">
+  <h2 class="text-4xl font-bold mb-6">Let’s Build Category-Defining Systems</h2>
+  <p class="text-gray-400 mb-6">Principal / Staff / Leadership Roles</p>
+
+  <p class="text-lg">📧 mathan.marshine@gmail.com</p>
+  <p class="text-lg">📞 +91 7299310993</p>
+</section>
+
+<footer class="text-center py-6 text-gray-600">
+  © 2026 Mathan Anto Marshine
+</footer>
+
+<script>
+  gsap.registerPlugin(ScrollTrigger);
+
+  gsap.utils.toArray(".glass").forEach(el => {
+    gsap.from(el, {
+      opacity: 0,
+      y: 40,
+      duration: 1,
+      scrollTrigger: {
+        trigger: el,
+        start: "top 85%",
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
